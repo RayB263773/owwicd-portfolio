@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d16">
+  <meta name="description" content="owwicd — портфолио разработчика C++. Проекты, технологии и контакты.">
+  <title>owwicd — C++ Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="projects.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">o.</span><span>owwicd<span class="brand-dot">/</span></span></a>
+    <nav><a class="nav-link active" href="#home">Главная</a><a class="nav-link" href="#about">Обо мне</a><a class="nav-link" href="#projects">Проекты</a></nav>
+    <a class="github-top" href="https://github.com/RayB263773" target="_blank" rel="noreferrer"><span>GitHub</span><span class="arrow">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & BUILDING</div>
+        <h1>Привет, я <span class="gradient-text">owwicd</span>.<br>Создаю вещи<br>на <span class="outline-text">C++</span><span class="cursor">_</span></h1>
+        <p class="hero-lead">Начинающий разработчик, которому нравится разбираться, как всё устроено внутри. Здесь — мои проекты, эксперименты и путь в разработке.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Смотреть проекты <span>↘</span></a><a class="button button-ghost" href="https://github.com/RayB263773" target="_blank" rel="noreferrer">Мой GitHub <span>↗</span></a></div>
+        <div class="hero-meta"><span><i class="meta-line"></i> C++ DEVELOPER</span><span>BASED ON CURIOSITY</span></div>
+      </div>
+      <div class="hero-art" aria-label="Декоративная иллюстрация кода">
+        <div class="art-glow"></div><div class="code-window">
+          <div class="window-head"><div class="window-dots"><i></i><i></i><i></i></div><span>main.cpp</span><span class="window-lock">C++</span></div>
+          <div class="code-body">
+            <div><b>01</b><span><em>#include</em> <strong>&lt;iostream&gt;</strong></span></div>
+            <div><b>02</b><span></span></div>
+            <div><b>03</b><span><em>int</em> <strong>main</strong>() {</span></div>
+            <div><b>04</b><span class="indent"><em>std::cout</em> &lt;&lt; <i>"Hello, world!"</i>;</span></div>
+            <div><b>05</b><span class="indent"><em>return</em> <strong>0</strong>;</span></div>
+            <div><b>06</b><span>}</span></div>
+          </div>
+          <div class="window-foot"><span><i class="tiny-pulse"></i> Ready to build</span><span>UTF-8&nbsp;&nbsp; C++20</span></div>
+        </div>
+        <div class="floating-chip chip-one"><span class="chip-icon">✳</span> learning by doing</div>
+        <div class="floating-chip chip-two"><span class="chip-icon">⌘</span> build · test · repeat</div>
+        <div class="art-index">001 <span>/</span> PORTFOLIO</div>
+      </div>
+    </section>
+
+    <section class="about-section wrap section" id="about">
+      <div class="section-kicker">01 / ABOUT ME</div>
+      <div class="about-grid"><div><h2>Любопытство<br>превращаю в <span class="gradient-text">код.</span></h2></div>
+        <div class="about-copy"><p>Я начинающий C++ разработчик. Изучаю программирование через практику: пробую новые инструменты, создаю приложения и постепенно усложняю собственные проекты.</p><p>Это портфолио — место, где собраны результаты моей работы. Со временем здесь будет появляться всё больше интересных разработок.</p>
+          <div class="tech-list"><span>C++</span><span>Qt 6</span><span>Linux</span><span>Git</span><span>SQL</span><span>JavaScript</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section wrap section" id="projects">
+      <div class="section-heading"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Мои <span class="gradient-text">проекты.</span></h2></div><span class="project-count" id="project-count">00 PROJECTS</span></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="projects-note"><span class="note-star">✳</span><span>Новые проекты будут появляться здесь по мере разработки.</span></div>
+    </section>
+
+    <section class="contact-section wrap section">
+      <div class="contact-card"><div class="section-kicker">03 / GET IN TOUCH</div><h2>Есть идея?<br><span class="gradient-text">Давай знакомиться.</span></h2><p>Следи за моими проектами и обновлениями на GitHub.</p><a class="button button-primary" href="https://github.com/RayB263773" target="_blank" rel="noreferrer">Перейти на GitHub <span>↗</span></a><div class="contact-decoration">owwicd<span>.</span></div></div>
+    </section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">o.</span><span>owwicd<span class="brand-dot">/</span></span></a><span>Designed & built with curiosity.</span><a href="https://github.com/RayB263773" target="_blank" rel="noreferrer">GITHUB ↗</a><span>© <span id="year"></span></span></footer>
+<script defer src="motion.js"></script>
+</body></html>
