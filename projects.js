@@ -28,8 +28,8 @@ window.PROJECTS = [
     overview: "Это простое клиент-серверное приложение, созданное для удобной публикации и чтения книг от других пользователей, а также создания собственного приватного хранилища книг. Для написания сервера был использован Crow и база данных PostgreSQL. работа с базой данных осуществляется при помощи libpqxx. Проект является учебным, и имеет большое количество недоработок",
     technologies: ["C++", "PostgreSQL", "Crow", "Docker", "HTML", "CSS", "Vanilla JS"],
     github: "https://github.com/RayB263773/minilibrary-web",
-    cover: "/home/milky/Documents/Progamming/owwicd-portfolio/assets/cover_minilibrary.png",
-    screenshots: ["/home/milky/Documents/Progamming/owwicd-portfolio/assets/screen_library_1.png",  "/home/milky/Documents/Progamming/owwicd-portfolio/assets/screen_library_2.png"],
+    cover: "assets/cover_minilibrary.png",
+    screenshots: ["assets/screen_library_1.png",  "assets/screen_library_2.png"],
     video: ""
   }
 ];
