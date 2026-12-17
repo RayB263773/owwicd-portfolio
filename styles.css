@@ -211,3 +211,24 @@ img { -webkit-user-drag: none; user-drag: none; }
     translate: none !important;
   }
 }
+.detail-cover-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+}
+
+.gallery-item.image-error::after {
+  content: "Не удалось загрузить изображение";
+  display: block;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
