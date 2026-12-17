@@ -31,5 +31,19 @@ window.PROJECTS = [
     cover: "assets/cover_minilibrary.png",
     screenshots: ["assets/screen_library_1.png",  "assets/screen_library_2.png"],
     video: ""
+  },
+  
+  {
+    id: "owwiclm-player",
+    title: "Owwiclm Music Player",
+    category: "Windows/Linux Application",
+    year: "2027",
+    description: "COMING SOON",
+    overview: "COMING SOON",
+    technologies: ["C++", "Qt6"],
+    github: "https://github.com/RayB263773/owwiclm-player",
+    cover: "",
+    screenshots: "",
+    video: ""
   }
 ];
